@@ -1,0 +1,418 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+<body>
+  <header class = "bg-black text-white py-12 uppercase">
+    <div class = "container mx-auto px-4 md:py-5 flex flex-row items-center justify-between space-x-4 lg:space-x-15"> 
+        <h1 class="font-roboto text-4xl md:text-6xl cursor-pointer font-bold bg-gradient-to-r from-red-500 to-gray-400 bg-clip-text text-transparent">Gega</h1>
+        <nav class = "text-sm space-x-2 lg:space-x-10 py-2 hidden md:block ">
+            <a href="#" class="hover:text-amber-200 transition duration-500">Movies</a>
+            <a href="#"class="hover:text-amber-200 transition duration-500">Celebriets</a>
+            <a href="#"class="hover:text-amber-200 transition duration-500">Blogs</a>
+            <a href="#"class="hover:text-amber-200 transition duration-500">News</a>
+        </nav>
+
+        <div class = "block md:hidden pr-4 -mr-80">
+            <div class="space-y-1 cursor-pointer">
+                <div class="rounded-full bg-white w-7 h-1"></div>
+               <div class="rounded-full bg-white w-7 h-1"></div>
+               <div class="rounded-full bg-white w-7 h-1"></div>
+            </div>
+        </div>
+
+        <div class = "flex flex-row">
+            <div class = "border-r px-4 mx-4 py-1 text-red-950 hidden md:block">
+                <form action="">
+                    <input type="text" class="w-20 lg:w-40 border-b bg-transparent outline-none hover:outline-none hover:border-red-800 text-white">
+                    <button class = "text-white hover:text-red-800 cursor-pointer duration-500"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+
+            <div class="space-x-4 font-roboto text-xl flex flex-nowrap">
+                <button><a href="#" class="hover:text-amber-300  hidden md:block">Login</a></button>
+                <button class="bg-red-700 py-2 px-2 w-20 rounded hover:bg-red-800 duration-500  hidden md:block"><a href="#">Sign Up</a></button>
+            </div>
+        </div>
+    </div>
+  </header>
+
+
+  <section class="h-140 group relative">
+    <img src="/images/darkknight.webp" alt="Dark-Knight" class="h-full w-full object-cover">
+    <div class = "absolute bottom-0 w-full bg-gradient-to-b from-transparent to-black px-5 md:px-0">
+        <div class = "container mx-auto">
+            <h3 class="text-amber-600 tracking-tighter uppercase text-sm group-hover:mb-1 duration-50">Action, Drama, Thriller</h3>
+            <h1 class="text-white text-5xl md:text-7xl uppercase group-hover:mb-1 duration-500">The Dark Knight</h1>
+            <p class="group-hover:mb-1 duration-500 w-2/3 text-white">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Officiis aspernatur fugit dolorem, illo incidunt deserunt quo vel doloribus quis laborum.</p>
+
+            <div class="flex space-x-7 opacity-0 group-hover:opacity-100 group-hover:mb-20 duration-1000">
+               <div class="flex space-x-2 items-center cursor-pointer">
+                    <a href="#" class="uppercase text-white font-roboto hover:text-red-700 duration-500">Watch Trailer</a>
+                    <div class="w-8 h-8 bg-red-700 text-center rounded-full flex items-center justify-center">
+                     <i class="fas fa-play"></i>
+                    </div>
+               </div>
+
+               <div class="flex space-x-2 items-center cursor-pointer">
+                    <a href="#" class="uppercase text-white font-roboto hover:text-red-700 duration-500">Full Synopsis</a>
+                    <div class="w-8 h-8 bg-red-700 text-center rounded-full flex items-center justify-center">
+                     <i class="fas fa-arrow-right"></i>
+                    </div>
+               </div>
+            </div>
+
+            <div class="flex space-x-3 absolute bottom-5 opacity-0 group-hover:opacity-100">
+                <div class="w-4 h-4 rounded-full bg-red-800"></div>
+                <div class="w-4 h-4 rounded-full bg-white"></div>
+                <div class="w-4 h-4 rounded-full bg-white"></div>
+                <div class="w-4 h-4 rounded-full bg-white"></div>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="bg-black py-24">
+    <div class="container mx-auto flex flex-col lg:flex-row space-x-16">
+        <div class="basis-2/3">
+            <div class=" flex flex-row space-x-3 divide-x divide-red-700 text-white">
+                <h2 class="uppercase tracking-wider font-mono px-2 hover:text-red-500 duration-500"><a href="#">Latest</a></h2>
+                <h2 class="uppercase tracking-wider font-mono px-2 hover:text-red-500 duration-500"><a href="#">Popular</a></h2>
+                <h2 class="uppercase tracking-wider font-mono px-2 hover:text-red-500 duration-500"><a href="#">Best</a></h2>
+            </div>
+
+            <div class="flex flex-wrap space-y-3 py-3 ">
+               <div class="basis-1/3 group relative overflow-hidden">
+                  <img src="/images/oblivion.jpg" alt="Oblivion" class="group-hover:scale-110 group-hover:opacity-50 duration-500 h-64">
+                  <div class="absolute px-4 bottom-8 cursor-pointer">
+                     <h3 class="font-bold text-xl md:text-3xl group-hover:mb-2 duration-500 hover:text-amber-500">Oblivion</h3>
+                     <p class=" opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-white text-xs md:text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, velit?</p>
+                     <div class="opacity-0 group-hover:opacity-100 space-x-3 text-sm md:text-2xl">
+                       <a href="#"><i class="fa-solid fa-play hover:text-red-700 duration-500"></i></a>
+                       <a href="#"><i class="fa-solid fa-arrow-right hover:text-red-700 duration-500"></i></a>
+                     </div>
+                     </div>
+               </div> 
+
+               <div class="basis-1/3 group relative overflow-hidden">
+                  <img src="/images/ob.jpg" alt="Oblivion" class="group-hover:scale-110 group-hover:opacity-50 duration-500 h-64 w-52">
+                  <div class="absolute px-4 bottom-8 cursor-pointer">
+                     <h3 class="font-bold text-3xl group-hover:mb-2 duration-500 hover:text-amber-500">Oblivion</h3>
+                     <p class=" opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-white text-xs md:text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, velit?</p>
+                     <div class="opacity-0 group-hover:opacity-100 space-x-3 text-sm md:text-2xl">
+                       <a href="#"><i class="fa-solid fa-play hover:text-red-700 duration-500"></i></a>
+                       <a href="#"><i class="fa-solid fa-arrow-right hover:text-red-700 duration-500"></i></a>
+                     </div>
+                     </div>
+               </div> 
+
+               <div class="basis-1/3 group relative overflow-hidden">
+                  <img src="/images/st.jpg" alt="Syranger Things" class="group-hover:scale-110 group-hover:opacity-50 duration-500 h-64 w-52">
+                  <div class="absolute px-4 bottom-8 cursor-pointer">
+                     <h3 class="font-bold text-2xl group-hover:mb-2 duration-500 hover:text-amber-500">Stranger Things</h3>
+                     <p class=" opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-white text-xs md:text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, velit?</p>
+                     <div class="opacity-0 group-hover:opacity-100 space-x-3 text-sm md:text-2xl">
+                       <a href="#"><i class="fa-solid fa-play hover:text-red-700 duration-500"></i></a>
+                       <a href="#"><i class="fa-solid fa-arrow-right hover:text-red-700 duration-500"></i></a>
+                     </div>
+                     </div>
+               </div> 
+
+               <div class="basis-1/3 group relative overflow-hidden">
+                  <img src="/images/evildead.jpg" alt="Evil Dead Rise" class="group-hover:scale-110 group-hover:opacity-50 duration-500 h-64 w-52">
+                  <div class="absolute px-4 bottom-8 cursor-pointer">
+                     <h3 class="font-bold text-2xl group-hover:mb-2 duration-500 hover:text-amber-500">Evil Dead Rise</h3>
+                     <p class=" opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-white text-xs md:text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, velit?</p>
+                     <div class="opacity-0 group-hover:opacity-100 space-x-3 text-sm md:text-2xl">
+                       <a href="#"><i class="fa-solid fa-play hover:text-red-700 duration-500"></i></a>
+                       <a href="#"><i class="fa-solid fa-arrow-right hover:text-red-700 duration-500"></i></a>
+                     </div>
+                     </div>
+               </div> 
+
+               <div class="basis-1/3 group relative overflow-hidden">
+                  <img src="/images/until.jpg" alt="Until Dawn" class="group-hover:scale-110 group-hover:opacity-50 duration-500 h-64 w-52">
+                  <div class="absolute px-4 bottom-8 cursor-pointer">
+                     <h3 class="font-bold text-2xl group-hover:mb-2 duration-500 hover:text-amber-500">Until Dawn</h3>
+                     <p class=" opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-white text-xs md:text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, velit?</p>
+                     <div class="opacity-0 group-hover:opacity-100 space-x-3 text-sm md:text-2xl">
+                       <a href="#"><i class="fa-solid fa-play hover:text-red-700 duration-500"></i></a>
+                       <a href="#"><i class="fa-solid fa-arrow-right hover:text-red-700 duration-500"></i></a>
+                     </div>
+                     </div>
+               </div> 
+
+               <div class="basis-1/3 group relative overflow-hidden">
+                  <img src="/images/forest.jpg" alt="The Forest" class="group-hover:scale-110 group-hover:opacity-50 duration-500 h-64 w-52">
+                  <div class="absolute px-4 bottom-8 cursor-pointer">
+                     <h3 class="font-bold text-3xl group-hover:mb-2 duration-500 hover:text-amber-500">The Forest</h3>
+                     <p class=" opacity-0 group-hover:opacity-100 group-hover:mb-10 duration-500 text-white text-xs md:text-base">Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique, velit?</p>
+                     <div class="opacity-0 group-hover:opacity-100 space-x-3 text-sm md:text-2xl">
+                       <a href="#"><i class="fa-solid fa-play hover:text-red-700 duration-500"></i></a>
+                       <a href="#"><i class="fa-solid fa-arrow-right hover:text-red-700 duration-500"></i></a>
+                     </div>
+                     </div>
+               </div> 
+            </div>
+        </div>
+
+        <div class="basis-1/3 px-3 md:px-0">
+            <h3 class="uppercase text-white font-mono">Hot news</h3>
+            <div class="flex flex-col py-4 space-y-2">
+                <div class=" flex flex-row">
+                    <div class="basis-1/3  text-white">
+                      <img src="/images/evildeadrise.jpeg" alt="Evil Dead Rise" class="h-20 w-52 md:w-0">
+                    </div>
+
+                   <div class="basis-2/3 text-white">
+                      <p class="text-white px-0 lg:px-2 font-roboto hover:text-amber-500 duration-500">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, laboriosam!</p>
+                    </div>
+                </div>
+
+                <div class=" flex flex-row">
+                    <div class="basis-1/3  text-white">
+                      <img src="/images/dawn.jpeg" alt="Dawn" class="h-20">
+                    </div>
+
+                   <div class="basis-2/3 text-white">
+                      <p class="text-white px-0 lg:px-2 font-roboto hover:text-amber-500 duration-500">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, laboriosam!</p>
+                    </div>
+                </div>
+
+                <div class=" flex flex-row">
+                    <div class="basis-1/3  text-white">
+                      <img src="/images/iamg.jpeg" alt="Image 1" class="h-20 w-40">
+                    </div>
+
+                   <div class="basis-2/3 text-white">
+                      <p class="text-white px-0 lg:px-2 font-roboto hover:text-amber-500 duration-500">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, laboriosam!</p>
+                    </div>
+                </div>
+
+                <div class=" flex flex-row">
+                    <div class="basis-1/3  text-white">
+                      <img src="/images/img2.jpeg" alt="Image 2" class="h-20 w-40">
+                    </div>
+
+                   <div class="basis-2/3 text-white">
+                      <p class="text-white px-0 lg:px-0 font-roboto hover:text-amber-500 duration-500">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, laboriosam!</p>
+                    </div>
+                </div>
+
+                <div class=" flex flex-row">
+                    <div class="basis-1/3  text-white">
+                      <img src="/images/img3.jpeg" alt="Image 3" class="h-20 w-52 md:w-0">
+                    </div>
+
+                   <div class="basis-2/3 text-white">
+                      <p class="text-white px-0 lg:px-2 font-roboto hover:text-amber-500 duration-500">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, laboriosam!</p>
+                    </div>
+                </div>
+
+                <div class=" flex flex-row">
+                    <div class="basis-1/3  text-white">
+                      <img src="/images/img4.jpeg" alt="Image 4" class="h-20 w-52 md:w-0">
+                    </div>
+
+                   <div class="basis-2/3 text-white">
+                      <p class="text-white px-0 lg:px-2 font-roboto hover:text-amber-500 duration-500">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Porro, laboriosam!</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <section class="bg-white text-black h-60">
+    <div class=" container mx-auto flex flex-col md:flex-row relative">
+        <div class="px-24 lg:px-64">
+            <img src="/images/matrix.png" alt="Matrix Reloaded" class="absolute h-56 hidden md:block">
+        </div>
+
+        <div class="py-12 flex flex-col px-5 md:px-24">
+             <h3 class="uppercase text-amber-500 font-semibold">Action, Drama, Thriller</h3>
+             <h2 class="text-3xl uppercase font-roboto">Matrix Reloaded</h2>
+             <p class="w-96">Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi maiores consequatur non aliquam incidunt fugit dignissimos inventore. Error, assumenda esse.</p>
+             <p class="text-red-700 uppercase font-roboto">8 wins 34 nominations</p>
+        </div>
+
+        <div class="left-10 absolute -top-12 bg-amber-400 rounded-full w-24 h-24 text-center flex items-center">
+            <p class="font-roboto text-2xl top-1 -rotate-45 text-red-800 font-bold">Oldie & Goldie</p>
+        </div>
+    </div>
+  </section>
+
+
+  <section class="bg-black">
+    <div class="container mx-auto px-24 py-28">
+        <h2 class="text-red-800 uppercase font-roboto text-2xl">Popular Posts</h2>
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-10 py-5">
+            <div class="col col-span-1 md:col-span-3 border border-red-800 ">
+                <div class="border-b border-red-800 p-4 flex flex-row justify-between">
+                    <h3 class="text-white uppercase font-roboto py-4">Acusantion dolduractio launtand... </h3>
+                    <img src="/images/pic 1.jpeg" alt="Picture 1" class="w-12 h-12 rounded-full">
+                </div>
+                <p class="text-white py-3 px-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis at ipsam ea earum impedit, voluptatum quos. Eligendi rem nisi saepe!</p>
+                <div class="border-t border-red-700 flex flex-row gap-10 justify-end py-2">
+                    <p class="text-white font-roboto uppercase">0n dec 17, 2023</p>
+                    <div class="flex flex-row gap-10 text-white">
+                        <div class="flex flex-row">
+                            <i class="fa-solid fa-comment text-sm py-1.5"></i><p class="font-roboto">12</p>
+                        </div>
+
+                        <div class="flex flex-row">
+                             <i class="fa-solid fa-heart text-sm py-1.5"></i><p class="font-roboto">34</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+           <div class="col col-span-1 md:col-span-3 border border-red-800 ">
+                <div class="border-b border-red-800 p-4 flex flex-row justify-between">
+                    <h3 class="text-white uppercase font-roboto py-4">Acusantion dolduractio launtand... </h3>
+                    <img src="/images/pic2.jpeg" alt="Picture 1" class="w-12 h-12 rounded-full">
+                </div>
+                <p class="text-white py-3 px-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis at ipsam ea earum impedit, voluptatum quos. Eligendi rem nisi saepe!</p>
+                <div class="border-t border-red-700 flex flex-row gap-10 justify-end py-2">
+                    <p class="text-white font-roboto uppercase">0n dec 17, 2023</p>
+                    <div class="flex flex-row gap-10 text-white">
+                        <div class="flex flex-row">
+                            <i class="fa-solid fa-comment text-sm py-1.5"></i><p class="font-roboto">12</p>
+                        </div>
+
+                        <div class="flex flex-row">
+                             <i class="fa-solid fa-heart text-sm py-1.5"></i><p class="font-roboto">34</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-5 py-3">
+            <div class="col col-span-1 border border-red-800 ">
+                <div class="border-b border-red-800 p-4 flex flex-row justify-between">
+                    <h3 class="text-white uppercase font-roboto py-4">Acusantion dolduractio launtand... </h3>
+                    <img src="/images/pic3.jpeg" alt="Picture 1" class="w-12 h-12 rounded-full">
+                </div>
+                <p class="text-white py-3 px-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis at ipsam ea earum impedit, voluptatum quos. Eligendi rem nisi saepe!</p>
+                <div class="border-t border-red-700 flex flex-row gap-10 justify-end py-2">
+                    <p class="text-white font-roboto uppercase">0n dec 17, 2023</p>
+                    <div class="flex flex-row gap-10 text-white">
+                        <div class="flex flex-row">
+                            <i class="fa-solid fa-comment text-sm py-1.5"></i><p class="font-roboto">12</p>
+                        </div>
+
+                        <div class="flex flex-row">
+                             <i class="fa-solid fa-heart text-sm py-1.5"></i><p class="font-roboto">34</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col col-span-1 border border-red-800 ">
+                <div class="border-b border-red-800 p-4 flex flex-row justify-between">
+                    <h3 class="text-white uppercase font-roboto py-4">Acusantion dolduractio launtand... </h3>
+                    <img src="/images/pic4.jpeg" alt="Picture 1" class="w-12 h-12 rounded-full">
+                </div>
+                <p class="text-white py-3 px-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis at ipsam ea earum impedit, voluptatum quos. Eligendi rem nisi saepe!</p>
+                <div class="border-t border-red-700 flex flex-row gap-10 justify-end py-2">
+                    <p class="text-white font-roboto uppercase">0n dec 17, 2023</p>
+                    <div class="flex flex-row gap-10 text-white">
+                        <div class="flex flex-row">
+                            <i class="fa-solid fa-comment text-sm py-1.5"></i><p class="font-roboto">12</p>
+                        </div>
+
+                        <div class="flex flex-row">
+                             <i class="fa-solid fa-heart text-sm py-1.5"></i><p class="font-roboto">34</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col col-span-1 border border-red-800 ">
+                <div class="border-b border-red-800 p-4 flex flex-row justify-between">
+                    <h3 class="text-white uppercase font-roboto py-4">Acusantion dolduractio launtand... </h3>
+                    <img src="/images/pic5.jpeg" alt="Picture 1" class="w-12 h-12 rounded-full">
+                </div>
+                <p class="text-white py-3 px-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis at ipsam ea earum impedit, voluptatum quos. Eligendi rem nisi saepe!</p>
+                <div class="border-t border-red-700 flex flex-row gap-10 justify-end py-2">
+                    <p class="text-white font-roboto uppercase">0n dec 17, 2023</p>
+                    <div class="flex flex-row gap-10 text-white">
+                        <div class="flex flex-row">
+                            <i class="fa-solid fa-comment text-sm py-1.5"></i><p class="font-roboto">12</p>
+                        </div>
+
+                        <div class="flex flex-row">
+                             <i class="fa-solid fa-heart text-sm py-1.5"></i><p class="font-roboto">34</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col col-span-1 border border-red-800 ">
+                <div class="border-b border-red-800 p-4 flex flex-row justify-between">
+                    <h3 class="text-white uppercase font-roboto py-4">Acusantion dolduractio launtand... </h3>
+                    <img src="/images/pic6.jpeg" alt="Picture 1" class="w-12 h-12 rounded-full">
+                </div>
+                <p class="text-white py-3 px-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis at ipsam ea earum impedit, voluptatum quos. Eligendi rem nisi saepe!</p>
+                <div class="border-t border-red-700 flex flex-row gap-10 justify-end py-2">
+                    <p class="text-white font-roboto uppercase">0n dec 17, 2023</p>
+                    <div class="flex flex-row gap-10 text-white">
+                        <div class="flex flex-row">
+                            <i class="fa-solid fa-comment text-sm py-1.5"></i><p class="font-roboto">12</p>
+                        </div>
+
+                        <div class="flex flex-row">
+                             <i class="fa-solid fa-heart text-sm py-1.5"></i><p class="font-roboto">34</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+  </section>
+
+
+  <footer class="bg-black text-white">
+    <div class="flex flex-col md:flex-row gap-10 lg:gap-0 container mx-auto px-24 lg:px-40">
+        <div class="basis-1/3 ">
+            <h3 class="bg-gradient-to-r from-red-500 to-gray-400 bg-clip-text text-transparent uppercase font-bold text-3xl">gega</h3>
+            <p class="font-roboto py-1.5">2022 ArinSoft</p>
+        </div>
+
+        <div class="basis-1/3">
+            <h3 class="uppercase font-roboto text-red-800 text-2xl">Links</h3>
+            <div class="flex flex-row gap-6 py-1.5">
+                <div class="flex flex-col">
+                <a href="#" class="uppercase font-roboto hover:text-amber-600 duration-500">Movies</a>
+                <a href="#" class="py-1.5 uppercase font-roboto hover:text-amber-600 duration-500">Blog</a>
+            </div>
+
+            <div class="flex flex-col px-10">
+                <a href="#" class="uppercase font-roboto hover:text-amber-600 duration-500">About</a>
+                <a href="#" class=" py-1.5 uppercase font-roboto hover:text-amber-600 duration-500">Celebrities</a>
+            </div>
+            </div>
+        </div>
+
+        <div class="basis-1/3">
+            <h3 class="uppercase font-roboto text-red-800 text-2xl">Follow Us</h3>
+            <div class="flex flex-row">
+                <form action="" class="flex flex-nowrap">
+                    <input type="text" placeholder="TYPE YOUR EMAIL" class="border border-red-800 outline-none py-1.5 px-1.5 text-sm">
+                    <button class="bg-red-800 py-1.5s px-2">SEND</button>
+                </form>
+            </div>
+        </div>
+    </div>
+  </footer>
+</body>
+</html>
